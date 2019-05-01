@@ -4,7 +4,7 @@ This blog post is dedicated to my parents, who are hunkered down at home in Anna
 
 I'm quilting because of them.  Read on and I'll tell you why.
 
-My parents live on a tropical island surrounded by the Gulf of Mexico and Tampa Bay.  They have various reasons why they did not or could not get off the island, and are staying put.  First they thought Irma was moving towards the East coast, but now we see it's going west and headed straight at them.   "The traffic is too bad, the bridge is up, we have nowhere to go," etc.
+My parents live on a tropical island surrounded by the Gulf of Mexico and [Tampa Bay](https://www.google.com/maps/place/Tampa+Bay,+Florida,+USA).  They have various reasons why they did not or could not get off the island, and are staying put.  First they thought Irma was moving towards the East coast, but now we see it's going west and headed straight at them.   "The traffic is too bad, the bridge is up, we have nowhere to go," etc.
 ![](https://i.imgur.com/3nVGCQa.jpg)
 
  Though I've tried very hard, I realize that there's nothing I can say or do to make them evacuate or to make this go away.  If I could, I would be there with them but I can't do that either.  So all I can do is hope. 
